@@ -1,3 +1,5 @@
+Note: The sprites used on this page were made by the incredibly talented and very cool [@shmegleskimo](https://twitter.com/shmegleskimo). Go give him a follow!
+
 The Palette Builder is the tool with which one creates the palette files to feed to [chameleon_set()](https://github.com/Lojemiru/Chameleon/wiki/Methods#chameleon_set).
 
 Upon opening the Palette Builder, you will be greeted with the following interface:
